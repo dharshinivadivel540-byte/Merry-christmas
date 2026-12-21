@@ -1,0 +1,16 @@
+.title{
+  color: rgb(153, 9, 9);
+  font-weight:bolder;
+  font-style: italic;
+  text-align: center;
+
+}
+#wish{
+  font-family: cursive;
+}
+body{
+  background-color:rgb(13, 160, 160);
+}
+#button{
+  color:brown;
+}

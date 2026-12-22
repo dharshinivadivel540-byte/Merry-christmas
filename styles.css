@@ -21,7 +21,7 @@ body{
   border-radius: 8px;
   cursor: pointer;
 }
-#panna-mudiyathu{
+#img1{
   transition:transform 0.3s;
   transform-origin:center; 
 }

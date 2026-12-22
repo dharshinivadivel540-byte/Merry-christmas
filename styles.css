@@ -13,8 +13,11 @@ body{
 }
 #button{
   display: block;
-  margin: auto;
+  margin: 0 auto;
   background-color: yellow;
   color: black;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 8px;
   cursor: pointer;
 }

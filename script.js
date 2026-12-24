@@ -6,12 +6,28 @@ function change(){
 	input.value="";
 	list.append(item);
 }
+let zoom=1;
+let angle=0;
 function zoomIn(){
-	zoomlevel+=0.1;
-	document.getElementById("button1").style.transform='scale(${zoomlevel})';
+	zoom+=0.1;
+	updateImage();
+}
 function zoomOut(){
-	zoomlevel-=0.1;
-		if(zommlevel<0.5){
-			zoomlevel=0.5;
-		}
-	document.getElementById("button2").style.transform='scale(${zoomlevel})';
+	zoom-=0.1;
+	if(zoom<0.5){
+		zoom=0.5;
+	}
+	updateImage();
+}
+function rotateImage(){
+	angle+=90;
+	updateImage();
+}
+function resetImage(){
+	zoom=1;
+	angle=0;
+	updateImage();
+}
+function updateImage(){
+	document.getElementbyId("img1").style.transform=scale(${zoom}) rotate(${angle}deg);
+}

@@ -21,8 +21,9 @@ function resetImage(){
 	updateImage();
 }
 function updateImage(){
-	var image=document.getElementbyId("myImage");
-	image.style.transform="scale("+ zoom +")";
+	// var image=document.getElementById("myImage");
+	// image.style.transform="scale("+ zoom +")";
+	document.getElementById("myImage").style.transform="scale("+ zoom +")";
 }
 function change(){
 	var input=document.getElementById("user-input");
@@ -31,5 +32,4 @@ function change(){
 	item.textContent=input.value;
 	input.value="";
 	list.append(item);
-}	
-
+}

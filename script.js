@@ -29,5 +29,8 @@ function resetImage(){
 	updateImage();
 }
 function updateImage(){
-	document.getElementbyId("myImage").style.transform=scale(${zoom}) rotate(${angle}deg);
+	var image=document.getElementbyId("myImage");
+	image.style.transform="scale("+ zoom +")";
+}
+	
 }

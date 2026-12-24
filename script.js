@@ -1,11 +1,3 @@
-function change(){
-	var input=document.getElementById("user-input");
-	var list=document.getElementById("name-list");
-	var item=document.createElement("li");
-	item.textContent=input.value;
-	input.value="";
-	list.append(item);
-}
 let zoom=1;
 let angle=0;
 function zoomIn(){
@@ -32,5 +24,12 @@ function updateImage(){
 	var image=document.getElementbyId("myImage");
 	image.style.transform="scale("+ zoom +")";
 }
-	
-}
+function change(){
+	var input=document.getElementById("user-input");
+	var list=document.getElementById("name-list");
+	var item=document.createElement("li");
+	item.textContent=input.value;
+	input.value="";
+	list.append(item);
+}	
+
